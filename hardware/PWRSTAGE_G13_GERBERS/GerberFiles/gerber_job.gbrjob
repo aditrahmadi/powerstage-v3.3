@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2025-03-20T17:56:30Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "Powerstage v3.3"
+        },
+        "Owner": "Aditya Rahmadi Putra Sasono <adityarahmadiputrasasono@mail.ugm.ac.id>",
+        "Size": {
+            "X": 56.34,
+            "Y": 62.484097
+        }
+    }
+}
